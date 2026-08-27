@@ -1,0 +1,11 @@
+.tarjeta
+ { position: relative;
+     width: 200px;
+      height: 120px;
+  background: #192c98; }
+.badge
+ { background: #82f523; 
+    color: #10142a; 
+    padding: 4px 8px;
+  border-radius: 6px;
+   font-weight: bold; }

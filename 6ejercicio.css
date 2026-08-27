@@ -1,0 +1,14 @@
+.signos {
+  display: grid (3, 1fr);
+  gap: 10px;
+}
+
+.item { 
+  background: #4d8dff;
+   color: white; 
+  display: flex;
+  height: 60px;
+   align-items: center;
+    justify-content: center;
+    
+   }

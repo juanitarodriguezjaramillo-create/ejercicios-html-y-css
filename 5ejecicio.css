@@ -1,0 +1,33 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+  background-color: #f4f4f4;
+  justify-content: space-between;
+
+}
+
+.navbar {
+  background-color: #e6afaf;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+
+h1 {
+  font-weight: 700;
+  text-align: center;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+center {
+  text-align: center;
+}

@@ -1,0 +1,12 @@
+.caja {
+  box-sizing: border-box;
+  width: 200px;
+  padding: 16px;
+  border: 2px solid #0c0c0c;
+  margin: 12px;
+}
+
+body {
+  background-color: #f086;
+  font-family: Arial, sans-serif;
+}
